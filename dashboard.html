@@ -1,5 +1,7 @@
 <title>CarryBee Delivery Dashboard</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="author" content="Maraj">
+<!-- Prepared by Maraj | Business Intelligence Assignment 1 | CarryBee Express data analysis. Original work. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* Layout: sticky filter bar, KPI row, insight strip, 2-column chart grid */
@@ -21,6 +23,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1
 header{padding:20px 0 12px}
 h1{font:700 24px/1.2 var(--f-head);margin:0;text-wrap:balance}
 .sub{color:var(--ink2);margin-top:4px}
+.by{margin-top:6px;font-size:12px;color:var(--ink2)}.by b{color:var(--c1)}
+footer.me{margin-top:16px;text-align:center;font-size:12px;color:var(--ink2)}
 .filters{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
 .filters label{display:flex;flex-direction:column;gap:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);min-width:0}
 .filters select,.filters input,.filters button{font:inherit;font-size:13px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 9px}
@@ -52,6 +56,7 @@ h1{font:700 24px/1.2 var(--f-head);margin:0;text-wrap:balance}
 <header>
   <h1>CarryBee Express Delivery Performance</h1>
   <div class="sub" id="period"></div>
+  <div class="by">Prepared by <b>Maraj</b> · Business Intelligence, Assignment 1 · Daffodil International University</div>
 </header>
 
 <section class="filters" aria-label="Filters">
@@ -78,6 +83,7 @@ h1{font:700 24px/1.2 var(--f-head);margin:0;text-wrap:balance}
   <div class="card wide"><h3>Daily order volume</h3><div class="d">Orders by delivery date and final status</div><div class="cv"><canvas id="ch-day"></canvas></div></div>
   <div class="card wide"><h3>Weekly delivery success rate</h3><div class="d">Share of orders delivered, by week of delivery (weeks start Monday)</div><div class="cv"><canvas id="ch-week"></canvas></div></div>
 </section>
+<footer class="me">Dashboard designed and built by <b>Maraj</b> for the CarryBee Express Ltd. Data Analyst Technical Assessment.</footer>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
